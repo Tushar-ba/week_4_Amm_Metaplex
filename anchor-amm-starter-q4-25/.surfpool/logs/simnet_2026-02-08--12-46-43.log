@@ -1,0 +1,41 @@
+[2026-02-08--12-46-43 INFO actix_server::builder] starting 5 workers
+[2026-02-08--12-46-43 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-08--12-46-43 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-08--12-46-43 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: J5avjNf7Y5aWCtkk3MRqkLktsFcSb8RtYJDWKeojbvQk
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [233, 241, 175, 31, 230, 253, 69, 129, 162, 48, 189, 238, 181, 195, 92, 225, 187, 114, 34, 43, 131, 19, 188, 26, 240, 223, 205, 115, 140, 49, 102, 25, 253, 195, 92, 150, 185, 228, 199, 167, 1, 166, 21, 124, 129, 248, 162, 193, 127, 197, 122, 70, 51, 59, 27, 113, 98, 80, 80, 41, 77, 24, 35, 197]
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-02-08--12-46-45 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey CqJsyb2cxM1dPBi2Gf2Es4tJkyFX3H3XzxxSvNTrnMyj
+[2026-02-08--12-46-46 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-02-08--12-46-50 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-02-08--12-46-51 INFO txtx::svm::deploy_program] Program Created - Program 6F52UPXbnd9xjzGeCWpAegJAyg2y3obQJafRJ7EYV62z has been deployed
+[2026-02-08--12-46-52 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2026-02-08--12-46-59 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44230.
+[2026-02-08--12-47-25 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:34218.
+[2026-02-08--12-47-51 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57020.
+[2026-02-08--12-47-53 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57030.
+[2026-02-08--12-50-13 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:47544.
+[2026-02-08--12-50-53 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44814.
+[2026-02-08--12-50-55 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44824.
+[2026-02-08--12-51-19 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:34536.
+[2026-02-08--12-51-21 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:34550.
+[2026-02-08--12-51-23 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:34556.
+[2026-02-08--12-51-42 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53662.
+[2026-02-08--12-53-00 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:58852.
+[2026-02-08--12-53-02 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:58854.
+[2026-02-08--12-53-52 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57816.
+[2026-02-08--12-53-55 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57824.
+[2026-02-08--12-53-57 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57838.
+[2026-02-08--13-00-30 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:36614.
+[2026-02-08--13-00-32 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:36624.
+[2026-02-08--13-00-56 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:37716.
+[2026-02-08--13-00-59 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:48250.
+[2026-02-08--13-01-11 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:34666.
+[2026-02-08--13-01-46 INFO actix_server::worker] shutting down idle worker
+[2026-02-08--13-01-46 INFO actix_server::worker] shutting down idle worker
+[2026-02-08--13-01-46 INFO actix_server::worker] shutting down idle worker
+[2026-02-08--13-01-46 INFO actix_server::accept] accept thread stopped
+[2026-02-08--13-01-46 INFO actix_server::worker] shutting down idle worker
+[2026-02-08--13-01-46 INFO actix_server::worker] shutting down idle worker
